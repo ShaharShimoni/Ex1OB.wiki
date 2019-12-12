@@ -55,13 +55,13 @@ This class has some constructor: (function f),(op,f1,f1),(String,f1,f2)(f1, op, 
 4)div-Divid between this function and the receiving function-take this and make it as the left f1, update the Operation to div and updating the right function to the receiving function.
 5)equals(Object f) -checking if this Cf and the receiving Object are equals- checks if the Object is instance of CF,is so, we will check f(x) between 100 Point, if the this.f(x)==receive.f(x) is equals in this Points,then they are equals.
 6)initFromString(String s) -receives a String and built a type of function from this string, we uses helpinitfromstring function to check it recursivly. We went over the string and puled out the operation, then we sended recursivly (to helpinitfromstring function) the Operations's-left and right.
-7)max(function f1) -Max between this function and the receiving function-take this and make it as the left f1, update the Operation to Max and updating the right function to the receiving function.
+7)max(function f1) - Max between this function and the receiving function-take this and make it as the left f1, update the Operation to Max and updating the right function to the receiving function.
 8)min(function f1) Min between this function and the receiving function-take this and make it as the left f1, update the Operation to Min and updating the right function to the receiving function.
-9)mul(function f1) -Mul between this function and the receiving function-take this and make it as the left f1, update the Operation to Mul and updating the right function to the receiving function.
-10)plus(function f1) -Plus between this function and the receiving function-take this and make it as the left f1, update the Operation to Plus and updating the right function to the receiving function.
-11)toString() -return a String representing this complex function.
+9)mul(function f1) - Mul between this function and the receiving function-take this and make it as the left f1, update the Operation to Mul and updating the right function to the receiving function.
+10)plus(function f1) - Plus between this function and the receiving function-take this and make it as the left f1, update the Operation to Plus and updating the right function to the receiving function.
+11)toString() - return a String representing this complex function.
 
-function Gui-This class helps us to draw our functions, to read functions from file and draw them,read from file and build a collection of function, and to save our collection of fuctions into a file.
+function Gui- This class helps us to draw our functions, to read functions from file and draw them,read from file and build a collection of function, and to save our collection of fuctions into a file.
 we use several function: 
 1)initFromFile - Init a new collection of functions from a file (each function in a row use toString()).
 2)saveToFileB - Save all the functions in the collection to given file (each function in a row use initFromString).
