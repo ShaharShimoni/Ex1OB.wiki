@@ -1,6 +1,6 @@
 This project represent some  tipe of functions: Polynom Monom Complex-Function, and drawing them.
 Our project contains Junit test for all of our classes.
-Monom:
+Monom (implements function):
  In our Monom's class, we have defined monom by the following features:
 The coefficient of X can only be a decimal number (can also be without a coefficient) 
 It possession should be an integer
@@ -19,7 +19,7 @@ The followig functions of Monom:
 10)copy- Copy (this) Monom and returns it.
 
 
-Polynom:
+Polynom (implements function):
 this class has three constructor: String, and Default(we decided it will be Monom-zero). 
 1)Polynom(String)- The function gets a string representing a polynomial and works by the recursion method:
 The function will look for a central + or - action and when you find one- send it to itself until the +/- and from then on. 
@@ -45,7 +45,7 @@ roothelp - we created a middle variable that represents the middle of the segmen
 16)Iterator-go over this Polynom- by Iterator of Monom.
 17)copy-creates a deap copy of this Polynom.
 
-ComplexFunction:This class represents a ComplexFunction
+ComplexFunction (implements function):This class represents a ComplexFunction
 This class has some constructor: (function f),(op,f1,f1),(String,f1,f2)(f1, op, f2), each function that not represented this way, is not a CF and thorows Excepsion, for Example (PLus,Null,f2); 
  - this class will create CF that are contains Operation and a function.
  - a function can be: Polynom , Monom or a CF.
@@ -61,7 +61,7 @@ This class has some constructor: (function f),(op,f1,f1),(String,f1,f2)(f1, op, 
 10)plus(function f1) - Plus between this function and the receiving function-take this and make it as the left f1, update the Operation to Plus and updating the right function to the receiving function.
 11)toString() - return a String representing this complex function.
 
-function Gui- This class helps us to draw our functions, to read functions from file and draw them,read from file and build a collection of function, and to save our collection of fuctions into a file.
+function Gui (implements functions)- This class helps us to draw our functions, to read functions from file and draw them,read from file and build a collection of function, and to save our collection of fuctions into a file.
 we use several function: 
 1)initFromFile - Init a new collection of functions from a file (each function in a row use toString()).
 2)saveToFileB - Save all the functions in the collection to given file (each function in a row use initFromString).
