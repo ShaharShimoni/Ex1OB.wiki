@@ -47,13 +47,13 @@ roothelp - we created a middle variable that represents the middle of the segmen
 
 ComplexFunction:This class represents a ComplexFunction
 This class has some constructor: (function f),(op,f1,f1),(String,f1,f2)(f1, op, f2), each function that not represented this way, is not a CF and thorows Excepsion, for Example (PLus,Null,f2); 
- -this class will create CF that are contains Operation and a function.
+ - this class will create CF that are contains Operation and a function.
  - a function can be: Polynom , Monom or a CF.
 1)f(x)-Calculates the function value at a point-using Polynom.f(x). Using the Operation we will activate the Operation on the two f(x), if the Operation is div, we wil not let to divid (f1) by zero (f2)- throws Exception.If the Operation is None, and we get two function, we will activate the Op only on f1.
 2)Comp-Comp on this function with the receiving function-take this and make it as the left f1, update the Operation to Comp and updating the right function to the receiving function.
 3)copy()-Copy this CF and returns it.
 4)div-Divid between this function and the receiving function-take this and make it as the left f1, update the Operation to div and updating the right function to the receiving function.
-5)equals(Object f) -checking if this Cf and the receiving Object are equals- checks if the Object is instance of CF,is so, we will check f(x) between 100 Point, if the this.f(x)==receive.f(x) is equals in this Points,then they are equals.
+5)equals(Object f) - checking if this Cf and the receiving Object are equals- checks if the Object is instance of CF,is so, we will check f(x) between 100 Point, if the this.f(x)==receive.f(x) is equals in this Points,then they are equals.
 6)initFromString(String s) -receives a String and built a type of function from this string, we uses helpinitfromstring function to check it recursivly. We went over the string and puled out the operation, then we sended recursivly (to helpinitfromstring function) the Operations's-left and right.
 7)max(function f1) - Max between this function and the receiving function-take this and make it as the left f1, update the Operation to Max and updating the right function to the receiving function.
 8)min(function f1) Min between this function and the receiving function-take this and make it as the left f1, update the Operation to Min and updating the right function to the receiving function.
