@@ -38,8 +38,8 @@ roothelp - we created a middle variable that represents the middle of the segmen
 12)sort()- We sorted by the compare function in the Comparator class to sort by power.
 13)toString()- returns a string that represent our Polynom: In this function we had to handle some problems such as: 
 - If the prefix is non-minus then before adding the monom to the string representing the answer, we will add a plus before, 
--if the prefix is minus we will add the monom as is.
--If the coefficient of the monom is 0, the function will not add it to the answer stirng. 
+- if the prefix is minus we will add the monom as is.
+- If the coefficient of the monom is 0, the function will not add it to the answer stirng. 
 14)gather ()-Colection all the same Powers as one Monom.First we will do the sort function and then we move on Monom Monom and check if its power is equal to the the Monom afterwards, if so,we use the add function and reset the monum.
 15)init from string-gets a string and returns a Polynom.
 16)Iterator-go over this Polynom- by Iterator of Monom.
